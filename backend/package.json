@@ -1,0 +1,29 @@
+{
+  "name": "municipal-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Backend centralizado del sistema municipal (Municipalidad C.P. Medio Mundo)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "migrate": "node src/database/migrate.js up",
+    "migrate:status": "node src/database/migrate.js status",
+    "seed": "node seeds/index.js",
+    "seed:demo": "node seeds/demo-users.js",
+    "clean:users": "node scripts/clean-users.js",
+    "test": "node --test --test-concurrency=1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "mariadb": "^3.5.4",
+    "multer": "^2.4.0",
+    "zod": "^3.23.8"
+  }
+}
