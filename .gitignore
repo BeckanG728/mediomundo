@@ -1,0 +1,15 @@
+# Trabajo local del agente (no es documentación del proyecto)
+/task/
+
+# Entorno, dependencias y artefactos generados
+.env
+node_modules/
+logs/
+adjuntos/
+*.log
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+*.swp
+*~
